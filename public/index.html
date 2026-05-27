@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>UAE Offer</title>
+
+  <style>
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom, #5f0a9d, #2b0047);
+      min-height: 100vh;
+      color: white;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 480px;
+      margin: auto;
+      text-align: center;
+    }
+
+    .badge {
+      background: #ffd500;
+      color: #000;
+      display: inline-block;
+      padding: 10px 24px;
+      border-radius: 999px;
+      font-weight: bold;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+
+    h1 {
+      font-size: 48px;
+      margin-top: 25px;
+      font-weight: 900;
+      line-height: 1.2;
+    }
+
+    h1 span {
+      color: #ffd500;
+    }
+
+    .desc {
+      margin-top: 18px;
+      font-size: 20px;
+      line-height: 1.6;
+      font-weight: bold;
+    }
+
+    .gift {
+      font-size: 70px;
+      margin: 20px 0;
+    }
+
+    .prizes {
+      display: flex;
+      gap: 10px;
+      margin-top: 20px;
+    }
+
+    .card {
+      flex: 1;
+      background: #8f2be2;
+      border: 3px solid #ffd500;
+      border-radius: 20px;
+      padding: 15px 8px;
+    }
+
+    .card img {
+      width: 75px;
+      height: 75px;
+      object-fit: contain;
+    }
+
+    .card h3 {
+      margin-top: 12px;
+      font-size: 13px;
+    }
+
+    .box {
+      background: #f2f2f2;
+      border-radius: 28px;
+      padding: 25px 18px;
+      margin-top: 30px;
+      color: black;
+    }
+
+    .box h2 {
+      color: #7d2ae8;
+      font-size: 30px;
+      margin-bottom: 22px;
+      font-weight: 900;
+    }
+
+    /* PHONE WRAP */
+
+    .phone-wrap {
+      display: flex;
+      flex-direction: row-reverse;
+      overflow: hidden;
+      border-radius: 20px;
+      border: 4px solid #cfd2d8;
+      background: white;
+      height: 75px;
+    }
+
+    /* +971 RIGHT SIDE */
+
+    .country {
+      width: 100px;
+      background: #d8dbe1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      font-weight: 900;
+      direction: ltr;
+    }
+
+    .phone-input {
+      flex: 1;
+      border: none;
+      outline: none;
+      padding: 0 15px;
+      font-size: 24px;
+      font-weight: bold;
+      text-align: center;
+    }
+
+    .btn {
+      width: 100%;
+      height: 75px;
+      border: none;
+      border-radius: 24px;
+      margin-top: 22px;
+      background: #ffd500;
+      color: black;
+      font-size: 28px;
+      font-weight: 900;
+      cursor: pointer;
+    }
+
+    .otp-box {
+      display: none;
+      margin-top: 20px;
+    }
+
+    .otp-input {
+      width: 100%;
+      height: 75px;
+      border-radius: 20px;
+      border: 4px solid #cfd2d8;
+      text-align: center;
+      font-size: 28px;
+      font-weight: bold;
+      outline: none;
+    }
+
+    .verify-btn {
+      background: #22c55e;
+      color: white;
+    }
+
+    .message {
+      margin-top: 20px;
+      font-size: 18px;
+      font-weight: bold;
+      color: #7d2ae8;
+    }
+
+    .footer {
+      margin-top: 25px;
+      color: #9d58ff;
+      font-size: 18px;
+      font-weight: bold;
+    }
+
+    .terms {
+      margin-top: 30px;
+      font-size: 12px;
+      line-height: 1.7;
+      color: #eee;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <div class="badge">
+      🇦🇪 عرض حصري للإمارات
+    </div>
+
+    <h1>
+      اربح <span>آيفون 16 برو</span>
+    </h1>
+
+    <div class="desc">
+      أدخل رقم هاتفك الآن للدخول في السحب والفوز بجوائز حصرية
+    </div>
+
+    <div class="gift">🎁</div>
+
+    <div class="prizes">
+
+      <!-- IPHONE -->
+      <div class="card">
+        <img src="https://i.ibb.co/B5tGx9x2/iphone-16.png">
+        <h3>iPhone 16</h3>
+      </div>
+
+      <!-- CASH -->
+      <div class="card">
+        <img src="https://i.ibb.co/S7WWWXJN/cash.png">
+        <h3>AED 10,000</h3>
+      </div>
+
+      <!-- AIRPODS -->
+      <div class="card">
+        <img src="https://i.ibb.co/XZbtrpsJ/111851-sp880-airpods-Pro-2nd-gen.png">
+        <h3>AirPods Pro</h3>
+      </div>
+
+    </div>
+
+    <div class="box">
+
+      <h2 id="title">
+        أدخل رقم هاتفك
+      </h2>
+
+      <!-- PHONE -->
+      <div class="phone-wrap">
+
+        <!-- INPUT LEFT -->
+        <input
+          id="phone"
+          class="phone-input"
+          type="tel"
+          maxlength="9"
+          placeholder="5XXXXXXXX"
+        />
+
+        <!-- +971 RIGHT -->
+        <div class="country">
+          +971
+        </div>
+
+      </div>
+
+      <!-- BUTTON -->
+      <button class="btn" id="requestBtn">
+        اشترك الآن
+      </button>
+
+      <!-- OTP -->
+      <div class="otp-box" id="otpBox">
+
+        <input
+          id="otp"
+          class="otp-input"
+          type="tel"
+          maxlength="4"
+          placeholder="Enter OTP"
+        />
+
+        <button class="btn verify-btn" id="verifyBtn">
+          Confirm OTP
+        </button>
+
+      </div>
+
+      <!-- MESSAGE -->
+      <div class="message" id="message"></div>
+
+      <div class="footer">
+        ⚡ عدد الفائزين محدود يومياً
+      </div>
+
+    </div>
+
+    <div class="terms">
+      بالمتابعة، فإنك توافق على الاشتراك في الخدمات الترويجية.
+      قد يتم تطبيق رسوم المشغل.
+    </div>
+
+  </div>
+
+  <script>
+
+    let txid = "";
+
+    const requestBtn = document.getElementById("requestBtn");
+    const verifyBtn = document.getElementById("verifyBtn");
+
+    // REQUEST PIN
+    requestBtn.onclick = async () => {
+
+      const phone =
+        document.getElementById("phone").value;
+
+      if (phone.length < 9) {
+
+        document.getElementById("message").innerText =
+          "Invalid UAE number";
+
+        return;
+
+      }
+
+      document.getElementById("message").innerText =
+        "Sending OTP...";
+
+      try {
+
+        const response = await fetch("/api/request-pin", {
+
+          method: "POST",
+
+          headers: {
+            "Content-Type": "application/json"
+          },
+
+          body: JSON.stringify({
+
+            msisdn: "971" + phone,
+
+            clickid:
+              new URLSearchParams(window.location.search)
+              .get("clickid") || "test"
+
+          })
+
+        });
+
+        const data = await response.json();
+
+        console.log(data);
+
+        if (data.success) {
+
+          txid = data.txid;
+
+          document.getElementById("otpBox").style.display =
+            "block";
+
+          document.getElementById("title").innerText =
+            "أدخل رمز OTP";
+
+          document.getElementById("message").innerText =
+            "OTP Sent";
+
+        } else {
+
+          document.getElementById("message").innerText =
+            data.message || "OTP Not Sent";
+
+        }
+
+      } catch (e) {
+
+        console.log(e);
+
+        document.getElementById("message").innerText =
+          "Server Error";
+
+      }
+
+    };
+
+    // VERIFY OTP
+    verifyBtn.onclick = async () => {
+
+      const otp =
+        document.getElementById("otp").value;
+
+      if (otp.length !== 4) {
+
+        document.getElementById("message").innerText =
+          "OTP must be 4 digits";
+
+        return;
+
+      }
+
+      document.getElementById("message").innerText =
+        "Verifying OTP...";
+
+      try {
+
+        const response = await fetch("/api/verify-pin", {
+
+          method: "POST",
+
+          headers: {
+            "Content-Type": "application/json"
+          },
+
+          body: JSON.stringify({
+
+            txid,
+            pin: otp
+
+          })
+
+        });
+
+        const data = await response.json();
+
+        console.log(data);
+
+        if (data.success) {
+
+          document.getElementById("message").innerText =
+            "Subscription Success";
+
+        } else {
+
+          document.getElementById("message").innerText =
+            data.message || "OTP Invalid";
+
+        }
+
+      } catch (e) {
+
+        console.log(e);
+
+        document.getElementById("message").innerText =
+          "Server Error";
+
+      }
+
+    };
+
+  </script>
+
+</body>
+</html>
